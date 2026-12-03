@@ -1,34 +1,34 @@
 {
-    "date": "2026-12-02",
+    "date": "2026-12-03",
     "top_5_trending": [
         {
             "repo": "/elementalsouls/Claude-BugHunter",
             "description": "暂无描述",
-            "stars_today": "1,593 stars today",
+            "stars_today": "1,418 stars today",
             "url": "https://github.com/elementalsouls/Claude-BugHunter"
         },
         {
             "repo": "/obra/superpowers",
             "description": "暂无描述",
-            "stars_today": "975 stars today",
+            "stars_today": "906 stars today",
             "url": "https://github.com/obra/superpowers"
         },
         {
             "repo": "/HKUDS/CLI-Anything",
             "description": "暂无描述",
-            "stars_today": "578 stars today",
+            "stars_today": "588 stars today",
             "url": "https://github.com/HKUDS/CLI-Anything"
         },
         {
             "repo": "/jingyaogong/minimind",
             "description": "暂无描述",
-            "stars_today": "557 stars today",
+            "stars_today": "512 stars today",
             "url": "https://github.com/jingyaogong/minimind"
         },
         {
             "repo": "/cursor/plugins",
             "description": "暂无描述",
-            "stars_today": "232 stars today",
+            "stars_today": "287 stars today",
             "url": "https://github.com/cursor/plugins"
         }
     ]
