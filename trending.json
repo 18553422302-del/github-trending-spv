@@ -1,35 +1,35 @@
 {
-    "date": "2026-12-03",
+    "date": "2026-12-04",
     "top_5_trending": [
         {
-            "repo": "/elementalsouls/Claude-BugHunter",
+            "repo": "/mattpocock/skills",
             "description": "暂无描述",
-            "stars_today": "1,418 stars today",
-            "url": "https://github.com/elementalsouls/Claude-BugHunter"
+            "stars_today": "743 stars today",
+            "url": "https://github.com/mattpocock/skills"
         },
         {
-            "repo": "/obra/superpowers",
+            "repo": "/bitcoin/bitcoin",
             "description": "暂无描述",
-            "stars_today": "906 stars today",
-            "url": "https://github.com/obra/superpowers"
+            "stars_today": "47 stars today",
+            "url": "https://github.com/bitcoin/bitcoin"
         },
         {
-            "repo": "/HKUDS/CLI-Anything",
+            "repo": "/thesysdev/openui",
             "description": "暂无描述",
-            "stars_today": "588 stars today",
-            "url": "https://github.com/HKUDS/CLI-Anything"
+            "stars_today": "222 stars today",
+            "url": "https://github.com/thesysdev/openui"
         },
         {
-            "repo": "/jingyaogong/minimind",
+            "repo": "/andrewyng/openworker",
             "description": "暂无描述",
-            "stars_today": "512 stars today",
-            "url": "https://github.com/jingyaogong/minimind"
+            "stars_today": "291 stars today",
+            "url": "https://github.com/andrewyng/openworker"
         },
         {
-            "repo": "/cursor/plugins",
+            "repo": "/Universidade-Livre/ciencia-da-computacao",
             "description": "暂无描述",
-            "stars_today": "287 stars today",
-            "url": "https://github.com/cursor/plugins"
+            "stars_today": "58 stars today",
+            "url": "https://github.com/Universidade-Livre/ciencia-da-computacao"
         }
     ]
 }
