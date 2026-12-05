@@ -1,34 +1,34 @@
 {
-    "date": "2026-12-04",
+    "date": "2026-12-05",
     "top_5_trending": [
         {
             "repo": "/mattpocock/skills",
             "description": "暂无描述",
-            "stars_today": "743 stars today",
+            "stars_today": "694 stars today",
             "url": "https://github.com/mattpocock/skills"
         },
         {
             "repo": "/bitcoin/bitcoin",
             "description": "暂无描述",
-            "stars_today": "47 stars today",
+            "stars_today": "49 stars today",
             "url": "https://github.com/bitcoin/bitcoin"
         },
         {
             "repo": "/thesysdev/openui",
             "description": "暂无描述",
-            "stars_today": "222 stars today",
+            "stars_today": "231 stars today",
             "url": "https://github.com/thesysdev/openui"
         },
         {
             "repo": "/andrewyng/openworker",
             "description": "暂无描述",
-            "stars_today": "291 stars today",
+            "stars_today": "297 stars today",
             "url": "https://github.com/andrewyng/openworker"
         },
         {
             "repo": "/Universidade-Livre/ciencia-da-computacao",
             "description": "暂无描述",
-            "stars_today": "58 stars today",
+            "stars_today": "59 stars today",
             "url": "https://github.com/Universidade-Livre/ciencia-da-computacao"
         }
     ]
