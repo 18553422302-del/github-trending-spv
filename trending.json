@@ -1,35 +1,35 @@
 {
-    "date": "2026-12-05",
+    "date": "2026-12-06",
     "top_5_trending": [
+        {
+            "repo": "/Infisical/infisical",
+            "description": "暂无描述",
+            "stars_today": "499 stars today",
+            "url": "https://github.com/Infisical/infisical"
+        },
+        {
+            "repo": "/jundot/omlx",
+            "description": "暂无描述",
+            "stars_today": "81 stars today",
+            "url": "https://github.com/jundot/omlx"
+        },
+        {
+            "repo": "/unslothai/unsloth",
+            "description": "暂无描述",
+            "stars_today": "181 stars today",
+            "url": "https://github.com/unslothai/unsloth"
+        },
         {
             "repo": "/mattpocock/skills",
             "description": "暂无描述",
-            "stars_today": "694 stars today",
+            "stars_today": "1,125 stars today",
             "url": "https://github.com/mattpocock/skills"
         },
         {
             "repo": "/bitcoin/bitcoin",
             "description": "暂无描述",
-            "stars_today": "49 stars today",
+            "stars_today": "307 stars today",
             "url": "https://github.com/bitcoin/bitcoin"
-        },
-        {
-            "repo": "/thesysdev/openui",
-            "description": "暂无描述",
-            "stars_today": "231 stars today",
-            "url": "https://github.com/thesysdev/openui"
-        },
-        {
-            "repo": "/andrewyng/openworker",
-            "description": "暂无描述",
-            "stars_today": "297 stars today",
-            "url": "https://github.com/andrewyng/openworker"
-        },
-        {
-            "repo": "/Universidade-Livre/ciencia-da-computacao",
-            "description": "暂无描述",
-            "stars_today": "59 stars today",
-            "url": "https://github.com/Universidade-Livre/ciencia-da-computacao"
         }
     ]
 }
