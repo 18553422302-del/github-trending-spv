@@ -1,35 +1,35 @@
 {
-    "date": "2026-12-06",
+    "date": "2026-12-07",
     "top_5_trending": [
         {
-            "repo": "/Infisical/infisical",
+            "repo": "/Niko1221/Strata",
             "description": "暂无描述",
-            "stars_today": "499 stars today",
-            "url": "https://github.com/Infisical/infisical"
-        },
-        {
-            "repo": "/jundot/omlx",
-            "description": "暂无描述",
-            "stars_today": "81 stars today",
-            "url": "https://github.com/jundot/omlx"
-        },
-        {
-            "repo": "/unslothai/unsloth",
-            "description": "暂无描述",
-            "stars_today": "181 stars today",
-            "url": "https://github.com/unslothai/unsloth"
-        },
-        {
-            "repo": "/mattpocock/skills",
-            "description": "暂无描述",
-            "stars_today": "1,125 stars today",
-            "url": "https://github.com/mattpocock/skills"
+            "stars_today": "1,170 stars today",
+            "url": "https://github.com/Niko1221/Strata"
         },
         {
             "repo": "/bitcoin/bitcoin",
             "description": "暂无描述",
-            "stars_today": "307 stars today",
+            "stars_today": "276 stars today",
             "url": "https://github.com/bitcoin/bitcoin"
+        },
+        {
+            "repo": "/andrewyng/openworker",
+            "description": "暂无描述",
+            "stars_today": "427 stars today",
+            "url": "https://github.com/andrewyng/openworker"
+        },
+        {
+            "repo": "/jundot/omlx",
+            "description": "暂无描述",
+            "stars_today": "306 stars today",
+            "url": "https://github.com/jundot/omlx"
+        },
+        {
+            "repo": "/jesdga95/basalt",
+            "description": "暂无描述",
+            "stars_today": "304 stars today",
+            "url": "https://github.com/jesdga95/basalt"
         }
     ]
 }
