@@ -1,35 +1,35 @@
 {
-    "date": "2026-12-07",
+    "date": "2026-12-08",
     "top_5_trending": [
+        {
+            "repo": "/RinDig/icm-architect",
+            "description": "暂无描述",
+            "stars_today": "1,293 stars today",
+            "url": "https://github.com/RinDig/icm-architect"
+        },
         {
             "repo": "/Niko1221/Strata",
             "description": "暂无描述",
-            "stars_today": "1,170 stars today",
+            "stars_today": "2,852 stars today",
             "url": "https://github.com/Niko1221/Strata"
         },
         {
             "repo": "/bitcoin/bitcoin",
             "description": "暂无描述",
-            "stars_today": "276 stars today",
+            "stars_today": "573 stars today",
             "url": "https://github.com/bitcoin/bitcoin"
         },
         {
-            "repo": "/andrewyng/openworker",
+            "repo": "/thesysdev/openui",
             "description": "暂无描述",
-            "stars_today": "427 stars today",
-            "url": "https://github.com/andrewyng/openworker"
+            "stars_today": "1,306 stars today",
+            "url": "https://github.com/thesysdev/openui"
         },
         {
-            "repo": "/jundot/omlx",
+            "repo": "/Infisical/infisical",
             "description": "暂无描述",
-            "stars_today": "306 stars today",
-            "url": "https://github.com/jundot/omlx"
-        },
-        {
-            "repo": "/jesdga95/basalt",
-            "description": "暂无描述",
-            "stars_today": "304 stars today",
-            "url": "https://github.com/jesdga95/basalt"
+            "stars_today": "582 stars today",
+            "url": "https://github.com/Infisical/infisical"
         }
     ]
 }
