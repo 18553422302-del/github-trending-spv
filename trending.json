@@ -1,35 +1,35 @@
 {
-    "date": "2026-12-08",
+    "date": "2026-12-09",
     "top_5_trending": [
+        {
+            "repo": "/ChromeDevTools/chrome-devtools-mcp",
+            "description": "暂无描述",
+            "stars_today": "398 stars today",
+            "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp"
+        },
+        {
+            "repo": "/helm/helm",
+            "description": "暂无描述",
+            "stars_today": "23 stars today",
+            "url": "https://github.com/helm/helm"
+        },
         {
             "repo": "/RinDig/icm-architect",
             "description": "暂无描述",
-            "stars_today": "1,293 stars today",
+            "stars_today": "1,709 stars today",
             "url": "https://github.com/RinDig/icm-architect"
         },
         {
-            "repo": "/Niko1221/Strata",
+            "repo": "/ruvnet/ruflo",
             "description": "暂无描述",
-            "stars_today": "2,852 stars today",
-            "url": "https://github.com/Niko1221/Strata"
+            "stars_today": "129 stars today",
+            "url": "https://github.com/ruvnet/ruflo"
         },
         {
-            "repo": "/bitcoin/bitcoin",
+            "repo": "/prettier/prettier",
             "description": "暂无描述",
-            "stars_today": "573 stars today",
-            "url": "https://github.com/bitcoin/bitcoin"
-        },
-        {
-            "repo": "/thesysdev/openui",
-            "description": "暂无描述",
-            "stars_today": "1,306 stars today",
-            "url": "https://github.com/thesysdev/openui"
-        },
-        {
-            "repo": "/Infisical/infisical",
-            "description": "暂无描述",
-            "stars_today": "582 stars today",
-            "url": "https://github.com/Infisical/infisical"
+            "stars_today": "19 stars today",
+            "url": "https://github.com/prettier/prettier"
         }
     ]
 }
