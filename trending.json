@@ -1,35 +1,35 @@
 {
-    "date": "2026-12-09",
+    "date": "2026-12-10",
     "top_5_trending": [
         {
-            "repo": "/ChromeDevTools/chrome-devtools-mcp",
+            "repo": "/langbot-app/LangBot",
             "description": "暂无描述",
-            "stars_today": "398 stars today",
-            "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp"
+            "stars_today": "845 stars today",
+            "url": "https://github.com/langbot-app/LangBot"
         },
         {
-            "repo": "/helm/helm",
+            "repo": "/magnitudedev/magnitude",
             "description": "暂无描述",
-            "stars_today": "23 stars today",
-            "url": "https://github.com/helm/helm"
+            "stars_today": "1,750 stars today",
+            "url": "https://github.com/magnitudedev/magnitude"
         },
         {
-            "repo": "/RinDig/icm-architect",
+            "repo": "/mksglu/context-mode",
             "description": "暂无描述",
-            "stars_today": "1,709 stars today",
-            "url": "https://github.com/RinDig/icm-architect"
+            "stars_today": "438 stars today",
+            "url": "https://github.com/mksglu/context-mode"
         },
         {
-            "repo": "/ruvnet/ruflo",
+            "repo": "/forcedotcom/sf-skills",
             "description": "暂无描述",
-            "stars_today": "129 stars today",
-            "url": "https://github.com/ruvnet/ruflo"
+            "stars_today": "4 stars today",
+            "url": "https://github.com/forcedotcom/sf-skills"
         },
         {
-            "repo": "/prettier/prettier",
+            "repo": "/NousResearch/hermes-agent",
             "description": "暂无描述",
-            "stars_today": "19 stars today",
-            "url": "https://github.com/prettier/prettier"
+            "stars_today": "376 stars today",
+            "url": "https://github.com/NousResearch/hermes-agent"
         }
     ]
 }
