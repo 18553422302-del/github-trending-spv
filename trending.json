@@ -1,35 +1,35 @@
 {
-    "date": "2026-12-10",
+    "date": "2026-12-11",
     "top_5_trending": [
-        {
-            "repo": "/langbot-app/LangBot",
-            "description": "暂无描述",
-            "stars_today": "845 stars today",
-            "url": "https://github.com/langbot-app/LangBot"
-        },
-        {
-            "repo": "/magnitudedev/magnitude",
-            "description": "暂无描述",
-            "stars_today": "1,750 stars today",
-            "url": "https://github.com/magnitudedev/magnitude"
-        },
         {
             "repo": "/mksglu/context-mode",
             "description": "暂无描述",
-            "stars_today": "438 stars today",
+            "stars_today": "469 stars today",
             "url": "https://github.com/mksglu/context-mode"
         },
         {
-            "repo": "/forcedotcom/sf-skills",
+            "repo": "/cloudflare/security-audit-skill",
             "description": "暂无描述",
-            "stars_today": "4 stars today",
-            "url": "https://github.com/forcedotcom/sf-skills"
+            "stars_today": "453 stars today",
+            "url": "https://github.com/cloudflare/security-audit-skill"
         },
         {
-            "repo": "/NousResearch/hermes-agent",
+            "repo": "/langbot-app/LangBot",
             "description": "暂无描述",
-            "stars_today": "376 stars today",
-            "url": "https://github.com/NousResearch/hermes-agent"
+            "stars_today": "1,555 stars today",
+            "url": "https://github.com/langbot-app/LangBot"
+        },
+        {
+            "repo": "/koala73/worldmonitor",
+            "description": "暂无描述",
+            "stars_today": "673 stars today",
+            "url": "https://github.com/koala73/worldmonitor"
+        },
+        {
+            "repo": "/KKKKhazix/khazix-skills",
+            "description": "暂无描述",
+            "stars_today": "175 stars today",
+            "url": "https://github.com/KKKKhazix/khazix-skills"
         }
     ]
 }
