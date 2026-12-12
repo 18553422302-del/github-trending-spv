@@ -1,35 +1,35 @@
 {
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "top_5_trending": [
         {
             "repo": "/mksglu/context-mode",
             "description": "暂无描述",
-            "stars_today": "469 stars today",
+            "stars_today": "1,273 stars today",
             "url": "https://github.com/mksglu/context-mode"
         },
         {
-            "repo": "/cloudflare/security-audit-skill",
+            "repo": "/zed-industries/gpui",
             "description": "暂无描述",
-            "stars_today": "453 stars today",
-            "url": "https://github.com/cloudflare/security-audit-skill"
+            "stars_today": "648 stars today",
+            "url": "https://github.com/zed-industries/gpui"
         },
         {
             "repo": "/langbot-app/LangBot",
             "description": "暂无描述",
-            "stars_today": "1,555 stars today",
+            "stars_today": "926 stars today",
             "url": "https://github.com/langbot-app/LangBot"
         },
         {
-            "repo": "/koala73/worldmonitor",
+            "repo": "/BaaRai/ARTEX",
             "description": "暂无描述",
-            "stars_today": "673 stars today",
-            "url": "https://github.com/koala73/worldmonitor"
+            "stars_today": "1,501 stars today",
+            "url": "https://github.com/BaaRai/ARTEX"
         },
         {
-            "repo": "/KKKKhazix/khazix-skills",
+            "repo": "/PathOfBuildingCommunity/PathOfBuilding-PoE2",
             "description": "暂无描述",
-            "stars_today": "175 stars today",
-            "url": "https://github.com/KKKKhazix/khazix-skills"
+            "stars_today": "108 stars today",
+            "url": "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2"
         }
     ]
 }
