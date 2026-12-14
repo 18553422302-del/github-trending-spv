@@ -1,35 +1,35 @@
 {
-    "date": "2026-12-13",
+    "date": "2026-12-14",
     "top_5_trending": [
+        {
+            "repo": "/heygen-com/hyperframes",
+            "description": "暂无描述",
+            "stars_today": "2,731 stars today",
+            "url": "https://github.com/heygen-com/hyperframes"
+        },
         {
             "repo": "/mksglu/context-mode",
             "description": "暂无描述",
-            "stars_today": "1,274 stars today",
+            "stars_today": "1,059 stars today",
             "url": "https://github.com/mksglu/context-mode"
         },
         {
-            "repo": "/zed-industries/gpui",
+            "repo": "/abhinavxd/libredesk",
             "description": "暂无描述",
-            "stars_today": "649 stars today",
-            "url": "https://github.com/zed-industries/gpui"
+            "stars_today": "134 stars today",
+            "url": "https://github.com/abhinavxd/libredesk"
         },
         {
-            "repo": "/langbot-app/LangBot",
+            "repo": "/horizon-rust/horizon",
             "description": "暂无描述",
-            "stars_today": "927 stars today",
-            "url": "https://github.com/langbot-app/LangBot"
+            "stars_today": "87 stars today",
+            "url": "https://github.com/horizon-rust/horizon"
         },
         {
-            "repo": "/BaaRai/ARTEX",
+            "repo": "/openai/skills",
             "description": "暂无描述",
-            "stars_today": "1,090 stars today",
-            "url": "https://github.com/BaaRai/ARTEX"
-        },
-        {
-            "repo": "/PathOfBuildingCommunity/PathOfBuilding-PoE2",
-            "description": "暂无描述",
-            "stars_today": "108 stars today",
-            "url": "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2"
+            "stars_today": "99 stars today",
+            "url": "https://github.com/openai/skills"
         }
     ]
 }
