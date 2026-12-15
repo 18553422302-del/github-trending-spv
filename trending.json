@@ -1,35 +1,35 @@
 {
-    "date": "2026-12-14",
+    "date": "2026-12-15",
     "top_5_trending": [
+        {
+            "repo": "/BitterSecurity/Decepticon",
+            "description": "暂无描述",
+            "stars_today": "1,689 stars today",
+            "url": "https://github.com/BitterSecurity/Decepticon"
+        },
         {
             "repo": "/heygen-com/hyperframes",
             "description": "暂无描述",
-            "stars_today": "2,731 stars today",
+            "stars_today": "3,188 stars today",
             "url": "https://github.com/heygen-com/hyperframes"
         },
         {
-            "repo": "/mksglu/context-mode",
+            "repo": "/NousResearch/hermes-agent",
             "description": "暂无描述",
-            "stars_today": "1,059 stars today",
-            "url": "https://github.com/mksglu/context-mode"
-        },
-        {
-            "repo": "/abhinavxd/libredesk",
-            "description": "暂无描述",
-            "stars_today": "134 stars today",
-            "url": "https://github.com/abhinavxd/libredesk"
+            "stars_today": "671 stars today",
+            "url": "https://github.com/NousResearch/hermes-agent"
         },
         {
             "repo": "/horizon-rust/horizon",
             "description": "暂无描述",
-            "stars_today": "87 stars today",
+            "stars_today": "1,215 stars today",
             "url": "https://github.com/horizon-rust/horizon"
         },
         {
-            "repo": "/openai/skills",
+            "repo": "/twobirdsfly/Hentai-Park",
             "description": "暂无描述",
-            "stars_today": "99 stars today",
-            "url": "https://github.com/openai/skills"
+            "stars_today": "2,655 stars today",
+            "url": "https://github.com/twobirdsfly/Hentai-Park"
         }
     ]
 }
