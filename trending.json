@@ -1,35 +1,35 @@
 {
-    "date": "2026-12-16",
+    "date": "2026-12-17",
     "top_5_trending": [
         {
-            "repo": "/BitterSecurity/Decepticon",
+            "repo": "/openai/plugins",
             "description": "暂无描述",
-            "stars_today": "1,685 stars today",
-            "url": "https://github.com/BitterSecurity/Decepticon"
+            "stars_today": "620 stars today",
+            "url": "https://github.com/openai/plugins"
+        },
+        {
+            "repo": "/danieldaeschle/rusty-teams",
+            "description": "暂无描述",
+            "stars_today": "825 stars today",
+            "url": "https://github.com/danieldaeschle/rusty-teams"
         },
         {
             "repo": "/heygen-com/hyperframes",
             "description": "暂无描述",
-            "stars_today": "3,193 stars today",
+            "stars_today": "2,118 stars today",
             "url": "https://github.com/heygen-com/hyperframes"
         },
         {
-            "repo": "/NousResearch/hermes-agent",
+            "repo": "/shanraisshan/claude-code-best-practice",
             "description": "暂无描述",
-            "stars_today": "672 stars today",
-            "url": "https://github.com/NousResearch/hermes-agent"
+            "stars_today": "753 stars today",
+            "url": "https://github.com/shanraisshan/claude-code-best-practice"
         },
         {
-            "repo": "/horizon-rust/horizon",
+            "repo": "/mattpocock/skills",
             "description": "暂无描述",
-            "stars_today": "1,216 stars today",
-            "url": "https://github.com/horizon-rust/horizon"
-        },
-        {
-            "repo": "/twobirdsfly/Hentai-Park",
-            "description": "暂无描述",
-            "stars_today": "2,654 stars today",
-            "url": "https://github.com/twobirdsfly/Hentai-Park"
+            "stars_today": "1,313 stars today",
+            "url": "https://github.com/mattpocock/skills"
         }
     ]
 }
