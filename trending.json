@@ -1,35 +1,35 @@
 {
-    "date": "2026-12-18",
+    "date": "2026-12-19",
     "top_5_trending": [
-        {
-            "repo": "/openai/plugins",
-            "description": "暂无描述",
-            "stars_today": "1,248 stars today",
-            "url": "https://github.com/openai/plugins"
-        },
         {
             "repo": "/mattpocock/skills",
             "description": "暂无描述",
-            "stars_today": "1,347 stars today",
+            "stars_today": "1,243 stars today",
             "url": "https://github.com/mattpocock/skills"
         },
         {
-            "repo": "/shanraisshan/claude-code-best-practice",
+            "repo": "/Leonxlnx/cinetic",
             "description": "暂无描述",
-            "stars_today": "1,265 stars today",
-            "url": "https://github.com/shanraisshan/claude-code-best-practice"
+            "stars_today": "677 stars today",
+            "url": "https://github.com/Leonxlnx/cinetic"
+        },
+        {
+            "repo": "/openai/plugins",
+            "description": "暂无描述",
+            "stars_today": "1,136 stars today",
+            "url": "https://github.com/openai/plugins"
+        },
+        {
+            "repo": "/php/php-src",
+            "description": "暂无描述",
+            "stars_today": "24 stars today",
+            "url": "https://github.com/php/php-src"
         },
         {
             "repo": "/google-gemini/gemini-skills",
             "description": "暂无描述",
-            "stars_today": "265 stars today",
+            "stars_today": "718 stars today",
             "url": "https://github.com/google-gemini/gemini-skills"
-        },
-        {
-            "repo": "/danieldaeschle/rusty-teams",
-            "description": "暂无描述",
-            "stars_today": "670 stars today",
-            "url": "https://github.com/danieldaeschle/rusty-teams"
         }
     ]
 }
