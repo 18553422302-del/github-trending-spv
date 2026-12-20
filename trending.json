@@ -1,35 +1,35 @@
 {
-    "date": "2026-12-19",
+    "date": "2026-12-20",
     "top_5_trending": [
         {
-            "repo": "/mattpocock/skills",
+            "repo": "/google/GNM",
             "description": "暂无描述",
-            "stars_today": "1,243 stars today",
-            "url": "https://github.com/mattpocock/skills"
+            "stars_today": "351 stars today",
+            "url": "https://github.com/google/GNM"
         },
         {
             "repo": "/Leonxlnx/cinetic",
             "description": "暂无描述",
-            "stars_today": "677 stars today",
+            "stars_today": "1,319 stars today",
             "url": "https://github.com/Leonxlnx/cinetic"
         },
         {
-            "repo": "/openai/plugins",
+            "repo": "/sickn33/agentic-awesome-skills",
             "description": "暂无描述",
-            "stars_today": "1,136 stars today",
-            "url": "https://github.com/openai/plugins"
+            "stars_today": "91 stars today",
+            "url": "https://github.com/sickn33/agentic-awesome-skills"
         },
         {
-            "repo": "/php/php-src",
+            "repo": "/HiveForensics-AI/knolo-core",
             "description": "暂无描述",
-            "stars_today": "24 stars today",
-            "url": "https://github.com/php/php-src"
+            "stars_today": "21 stars today",
+            "url": "https://github.com/HiveForensics-AI/knolo-core"
         },
         {
-            "repo": "/google-gemini/gemini-skills",
+            "repo": "/mattpocock/skills",
             "description": "暂无描述",
-            "stars_today": "718 stars today",
-            "url": "https://github.com/google-gemini/gemini-skills"
+            "stars_today": "1,170 stars today",
+            "url": "https://github.com/mattpocock/skills"
         }
     ]
 }
