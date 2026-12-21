@@ -1,35 +1,35 @@
 {
-    "date": "2026-12-20",
+    "date": "2026-12-21",
     "top_5_trending": [
         {
             "repo": "/google/GNM",
             "description": "暂无描述",
-            "stars_today": "351 stars today",
+            "stars_today": "1,240 stars today",
             "url": "https://github.com/google/GNM"
-        },
-        {
-            "repo": "/Leonxlnx/cinetic",
-            "description": "暂无描述",
-            "stars_today": "1,319 stars today",
-            "url": "https://github.com/Leonxlnx/cinetic"
-        },
-        {
-            "repo": "/sickn33/agentic-awesome-skills",
-            "description": "暂无描述",
-            "stars_today": "91 stars today",
-            "url": "https://github.com/sickn33/agentic-awesome-skills"
         },
         {
             "repo": "/HiveForensics-AI/knolo-core",
             "description": "暂无描述",
-            "stars_today": "21 stars today",
+            "stars_today": "327 stars today",
             "url": "https://github.com/HiveForensics-AI/knolo-core"
         },
         {
-            "repo": "/mattpocock/skills",
+            "repo": "/Leonxlnx/cinetic",
             "description": "暂无描述",
-            "stars_today": "1,170 stars today",
-            "url": "https://github.com/mattpocock/skills"
+            "stars_today": "1,369 stars today",
+            "url": "https://github.com/Leonxlnx/cinetic"
+        },
+        {
+            "repo": "/ag-ui-protocol/ag-ui",
+            "description": "暂无描述",
+            "stars_today": "57 stars today",
+            "url": "https://github.com/ag-ui-protocol/ag-ui"
+        },
+        {
+            "repo": "/1jehuang/jcode",
+            "description": "暂无描述",
+            "stars_today": "180 stars today",
+            "url": "https://github.com/1jehuang/jcode"
         }
     ]
 }
