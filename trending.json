@@ -1,35 +1,35 @@
 {
-    "date": "2026-12-21",
+    "date": "2026-12-22",
     "top_5_trending": [
         {
-            "repo": "/google/GNM",
+            "repo": "/sickn33/agentic-awesome-skills",
             "description": "暂无描述",
-            "stars_today": "1,240 stars today",
-            "url": "https://github.com/google/GNM"
-        },
-        {
-            "repo": "/HiveForensics-AI/knolo-core",
-            "description": "暂无描述",
-            "stars_today": "327 stars today",
-            "url": "https://github.com/HiveForensics-AI/knolo-core"
+            "stars_today": "753 stars today",
+            "url": "https://github.com/sickn33/agentic-awesome-skills"
         },
         {
             "repo": "/Leonxlnx/cinetic",
             "description": "暂无描述",
-            "stars_today": "1,369 stars today",
+            "stars_today": "1,926 stars today",
             "url": "https://github.com/Leonxlnx/cinetic"
         },
         {
-            "repo": "/ag-ui-protocol/ag-ui",
+            "repo": "/google/GNM",
             "description": "暂无描述",
-            "stars_today": "57 stars today",
-            "url": "https://github.com/ag-ui-protocol/ag-ui"
+            "stars_today": "1,839 stars today",
+            "url": "https://github.com/google/GNM"
         },
         {
-            "repo": "/1jehuang/jcode",
+            "repo": "/openhackai/OpenHack",
             "description": "暂无描述",
-            "stars_today": "180 stars today",
-            "url": "https://github.com/1jehuang/jcode"
+            "stars_today": "1,134 stars today",
+            "url": "https://github.com/openhackai/OpenHack"
+        },
+        {
+            "repo": "/debpalash/VoiceStudio",
+            "description": "暂无描述",
+            "stars_today": "1,640 stars today",
+            "url": "https://github.com/debpalash/VoiceStudio"
         }
     ]
 }
