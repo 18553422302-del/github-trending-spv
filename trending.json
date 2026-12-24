@@ -1,35 +1,35 @@
 {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "top_5_trending": [
         {
-            "repo": "/NVIDIA/NOCA",
+            "repo": "/mlflow/mlflow",
             "description": "暂无描述",
-            "stars_today": "2,518 stars today",
-            "url": "https://github.com/NVIDIA/NOCA"
+            "stars_today": "14 stars today",
+            "url": "https://github.com/mlflow/mlflow"
         },
         {
-            "repo": "/google/GNM",
+            "repo": "/pydantic/pydantic",
             "description": "暂无描述",
-            "stars_today": "2,312 stars today",
-            "url": "https://github.com/google/GNM"
+            "stars_today": "34 stars today",
+            "url": "https://github.com/pydantic/pydantic"
         },
         {
-            "repo": "/deepseek-ai/3FS",
+            "repo": "/apache/kafka",
             "description": "暂无描述",
-            "stars_today": "568 stars today",
-            "url": "https://github.com/deepseek-ai/3FS"
+            "stars_today": "17 stars today",
+            "url": "https://github.com/apache/kafka"
         },
         {
-            "repo": "/kalil0321/reverse-api-engineer",
+            "repo": "/solidjs/solid",
             "description": "暂无描述",
-            "stars_today": "324 stars today",
-            "url": "https://github.com/kalil0321/reverse-api-engineer"
+            "stars_today": "0 stars today",
+            "url": "https://github.com/solidjs/solid"
         },
         {
-            "repo": "/google/skills",
+            "repo": "/sveltejs/svelte",
             "description": "暂无描述",
-            "stars_today": "117 stars today",
-            "url": "https://github.com/google/skills"
+            "stars_today": "24 stars today",
+            "url": "https://github.com/sveltejs/svelte"
         }
     ]
 }
