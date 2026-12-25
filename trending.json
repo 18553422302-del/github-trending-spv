@@ -1,35 +1,35 @@
 {
-    "date": "2026-12-24",
+    "date": "2026-12-25",
     "top_5_trending": [
         {
-            "repo": "/mlflow/mlflow",
+            "repo": "/nextlevelbuilder/ui-ux-pro-max-skill",
             "description": "暂无描述",
-            "stars_today": "14 stars today",
-            "url": "https://github.com/mlflow/mlflow"
+            "stars_today": "1,251 stars today",
+            "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill"
         },
         {
-            "repo": "/pydantic/pydantic",
+            "repo": "/google-gemini/demolab",
             "description": "暂无描述",
-            "stars_today": "34 stars today",
-            "url": "https://github.com/pydantic/pydantic"
+            "stars_today": "560 stars today",
+            "url": "https://github.com/google-gemini/demolab"
         },
         {
-            "repo": "/apache/kafka",
+            "repo": "/google/skills",
             "description": "暂无描述",
-            "stars_today": "17 stars today",
-            "url": "https://github.com/apache/kafka"
+            "stars_today": "267 stars today",
+            "url": "https://github.com/google/skills"
         },
         {
-            "repo": "/solidjs/solid",
+            "repo": "/NVIDIA/NOCA",
             "description": "暂无描述",
-            "stars_today": "0 stars today",
-            "url": "https://github.com/solidjs/solid"
+            "stars_today": "1,669 stars today",
+            "url": "https://github.com/NVIDIA/NOCA"
         },
         {
-            "repo": "/sveltejs/svelte",
+            "repo": "/earendil-works/pi",
             "description": "暂无描述",
-            "stars_today": "24 stars today",
-            "url": "https://github.com/sveltejs/svelte"
+            "stars_today": "422 stars today",
+            "url": "https://github.com/earendil-works/pi"
         }
     ]
 }
