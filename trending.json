@@ -1,35 +1,35 @@
 {
-    "date": "2026-12-25",
+    "date": "2026-12-26",
     "top_5_trending": [
         {
-            "repo": "/nextlevelbuilder/ui-ux-pro-max-skill",
+            "repo": "/Thysrael/Horizon",
             "description": "暂无描述",
-            "stars_today": "1,251 stars today",
-            "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill"
+            "stars_today": "950 stars today",
+            "url": "https://github.com/Thysrael/Horizon"
+        },
+        {
+            "repo": "/ccch1mneyyy/dsh-Go",
+            "description": "暂无描述",
+            "stars_today": "2,375 stars today",
+            "url": "https://github.com/ccch1mneyyy/dsh-Go"
         },
         {
             "repo": "/google-gemini/demolab",
             "description": "暂无描述",
-            "stars_today": "560 stars today",
+            "stars_today": "870 stars today",
             "url": "https://github.com/google-gemini/demolab"
         },
         {
-            "repo": "/google/skills",
+            "repo": "/alibaba/open-code-review",
             "description": "暂无描述",
-            "stars_today": "267 stars today",
-            "url": "https://github.com/google/skills"
+            "stars_today": "469 stars today",
+            "url": "https://github.com/alibaba/open-code-review"
         },
         {
-            "repo": "/NVIDIA/NOCA",
+            "repo": "/mlflow/mlflow",
             "description": "暂无描述",
-            "stars_today": "1,669 stars today",
-            "url": "https://github.com/NVIDIA/NOCA"
-        },
-        {
-            "repo": "/earendil-works/pi",
-            "description": "暂无描述",
-            "stars_today": "422 stars today",
-            "url": "https://github.com/earendil-works/pi"
+            "stars_today": "69 stars today",
+            "url": "https://github.com/mlflow/mlflow"
         }
     ]
 }
