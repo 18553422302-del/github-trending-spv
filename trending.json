@@ -1,35 +1,35 @@
 {
-    "date": "2026-12-26",
+    "date": "2026-12-27",
     "top_5_trending": [
         {
             "repo": "/Thysrael/Horizon",
             "description": "暂无描述",
-            "stars_today": "950 stars today",
+            "stars_today": "1,276 stars today",
             "url": "https://github.com/Thysrael/Horizon"
         },
         {
-            "repo": "/ccch1mneyyy/dsh-Go",
+            "repo": "/0x0funky/agent-sprite-forge",
             "description": "暂无描述",
-            "stars_today": "2,375 stars today",
-            "url": "https://github.com/ccch1mneyyy/dsh-Go"
+            "stars_today": "512 stars today",
+            "url": "https://github.com/0x0funky/agent-sprite-forge"
         },
         {
-            "repo": "/google-gemini/demolab",
+            "repo": "/nextlevelbuilder/ui-ux-pro-max-skill",
             "description": "暂无描述",
-            "stars_today": "870 stars today",
-            "url": "https://github.com/google-gemini/demolab"
+            "stars_today": "1,299 stars today",
+            "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill"
         },
         {
-            "repo": "/alibaba/open-code-review",
+            "repo": "/google/or-tools",
             "description": "暂无描述",
-            "stars_today": "469 stars today",
-            "url": "https://github.com/alibaba/open-code-review"
+            "stars_today": "207 stars today",
+            "url": "https://github.com/google/or-tools"
         },
         {
-            "repo": "/mlflow/mlflow",
+            "repo": "/kalil0321/reverse-api-engineer",
             "description": "暂无描述",
-            "stars_today": "69 stars today",
-            "url": "https://github.com/mlflow/mlflow"
+            "stars_today": "1,380 stars today",
+            "url": "https://github.com/kalil0321/reverse-api-engineer"
         }
     ]
 }
