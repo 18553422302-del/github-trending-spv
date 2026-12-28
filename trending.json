@@ -1,35 +1,35 @@
 {
-    "date": "2026-12-27",
+    "date": "2026-12-28",
     "top_5_trending": [
         {
             "repo": "/Thysrael/Horizon",
             "description": "暂无描述",
-            "stars_today": "1,276 stars today",
+            "stars_today": "1,579 stars today",
             "url": "https://github.com/Thysrael/Horizon"
         },
         {
             "repo": "/0x0funky/agent-sprite-forge",
             "description": "暂无描述",
-            "stars_today": "512 stars today",
+            "stars_today": "770 stars today",
             "url": "https://github.com/0x0funky/agent-sprite-forge"
         },
         {
-            "repo": "/nextlevelbuilder/ui-ux-pro-max-skill",
+            "repo": "/Panniantong/Agent-Reach",
             "description": "暂无描述",
-            "stars_today": "1,299 stars today",
-            "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill"
+            "stars_today": "1,913 stars today",
+            "url": "https://github.com/Panniantong/Agent-Reach"
+        },
+        {
+            "repo": "/sergebulaev/linkedin-skills",
+            "description": "暂无描述",
+            "stars_today": "675 stars today",
+            "url": "https://github.com/sergebulaev/linkedin-skills"
         },
         {
             "repo": "/google/or-tools",
             "description": "暂无描述",
-            "stars_today": "207 stars today",
+            "stars_today": "649 stars today",
             "url": "https://github.com/google/or-tools"
-        },
-        {
-            "repo": "/kalil0321/reverse-api-engineer",
-            "description": "暂无描述",
-            "stars_today": "1,380 stars today",
-            "url": "https://github.com/kalil0321/reverse-api-engineer"
         }
     ]
 }
