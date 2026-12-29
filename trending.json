@@ -1,35 +1,35 @@
 {
-    "date": "2026-12-28",
+    "date": "2026-12-29",
     "top_5_trending": [
-        {
-            "repo": "/Thysrael/Horizon",
-            "description": "暂无描述",
-            "stars_today": "1,579 stars today",
-            "url": "https://github.com/Thysrael/Horizon"
-        },
         {
             "repo": "/0x0funky/agent-sprite-forge",
             "description": "暂无描述",
-            "stars_today": "770 stars today",
+            "stars_today": "1,492 stars today",
             "url": "https://github.com/0x0funky/agent-sprite-forge"
         },
         {
-            "repo": "/Panniantong/Agent-Reach",
+            "repo": "/Thysrael/Horizon",
             "description": "暂无描述",
-            "stars_today": "1,913 stars today",
-            "url": "https://github.com/Panniantong/Agent-Reach"
+            "stars_today": "1,853 stars today",
+            "url": "https://github.com/Thysrael/Horizon"
         },
         {
-            "repo": "/sergebulaev/linkedin-skills",
+            "repo": "/thisnick/agent-wechat",
             "description": "暂无描述",
-            "stars_today": "675 stars today",
-            "url": "https://github.com/sergebulaev/linkedin-skills"
+            "stars_today": "841 stars today",
+            "url": "https://github.com/thisnick/agent-wechat"
         },
         {
-            "repo": "/google/or-tools",
+            "repo": "/BitterSecurity/Decepticon",
             "description": "暂无描述",
-            "stars_today": "649 stars today",
-            "url": "https://github.com/google/or-tools"
+            "stars_today": "1,546 stars today",
+            "url": "https://github.com/BitterSecurity/Decepticon"
+        },
+        {
+            "repo": "/NVIDIA/warp",
+            "description": "暂无描述",
+            "stars_today": "680 stars today",
+            "url": "https://github.com/NVIDIA/warp"
         }
     ]
 }
