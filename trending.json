@@ -1,35 +1,35 @@
 {
-    "date": "2026-12-29",
+    "date": "2026-12-30",
     "top_5_trending": [
         {
             "repo": "/0x0funky/agent-sprite-forge",
             "description": "暂无描述",
-            "stars_today": "1,492 stars today",
+            "stars_today": "2,086 stars today",
             "url": "https://github.com/0x0funky/agent-sprite-forge"
+        },
+        {
+            "repo": "/BitterSecurity/Decepticon",
+            "description": "暂无描述",
+            "stars_today": "2,508 stars today",
+            "url": "https://github.com/BitterSecurity/Decepticon"
         },
         {
             "repo": "/Thysrael/Horizon",
             "description": "暂无描述",
-            "stars_today": "1,853 stars today",
+            "stars_today": "1,197 stars today",
             "url": "https://github.com/Thysrael/Horizon"
         },
         {
             "repo": "/thisnick/agent-wechat",
             "description": "暂无描述",
-            "stars_today": "841 stars today",
+            "stars_today": "1,877 stars today",
             "url": "https://github.com/thisnick/agent-wechat"
         },
         {
-            "repo": "/BitterSecurity/Decepticon",
+            "repo": "/shinyobjectz/raea",
             "description": "暂无描述",
-            "stars_today": "1,546 stars today",
-            "url": "https://github.com/BitterSecurity/Decepticon"
-        },
-        {
-            "repo": "/NVIDIA/warp",
-            "description": "暂无描述",
-            "stars_today": "680 stars today",
-            "url": "https://github.com/NVIDIA/warp"
+            "stars_today": "295 stars today",
+            "url": "https://github.com/shinyobjectz/raea"
         }
     ]
 }
