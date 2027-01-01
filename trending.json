@@ -1,35 +1,35 @@
 {
-    "date": "2026-12-31",
+    "date": "2027-01-01",
     "top_5_trending": [
-        {
-            "repo": "/cursor/plugins",
-            "description": "暂无描述",
-            "stars_today": "2,574 stars today",
-            "url": "https://github.com/cursor/plugins"
-        },
         {
             "repo": "/0x0funky/agent-sprite-forge",
             "description": "暂无描述",
-            "stars_today": "2,326 stars today",
+            "stars_today": "1,260 stars today",
             "url": "https://github.com/0x0funky/agent-sprite-forge"
         },
         {
             "repo": "/mattpocock/skills",
             "description": "暂无描述",
-            "stars_today": "1,689 stars today",
+            "stars_today": "1,489 stars today",
             "url": "https://github.com/mattpocock/skills"
         },
         {
-            "repo": "/OpenBMB/VoxCPM",
+            "repo": "/KeygraphHQ/shannon",
             "description": "暂无描述",
-            "stars_today": "495 stars today",
-            "url": "https://github.com/OpenBMB/VoxCPM"
+            "stars_today": "207 stars today",
+            "url": "https://github.com/KeygraphHQ/shannon"
         },
         {
-            "repo": "/pbakaus/impeccable",
+            "repo": "/opendatalab/MinerU",
             "description": "暂无描述",
-            "stars_today": "1,065 stars today",
-            "url": "https://github.com/pbakaus/impeccable"
+            "stars_today": "968 stars today",
+            "url": "https://github.com/opendatalab/MinerU"
+        },
+        {
+            "repo": "/soxoj/maigret",
+            "description": "暂无描述",
+            "stars_today": "152 stars today",
+            "url": "https://github.com/soxoj/maigret"
         }
     ]
 }
