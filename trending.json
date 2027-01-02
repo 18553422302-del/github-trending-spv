@@ -1,35 +1,35 @@
 {
-    "date": "2027-01-01",
+    "date": "2027-01-02",
     "top_5_trending": [
         {
-            "repo": "/0x0funky/agent-sprite-forge",
+            "repo": "/physicsdolphin/nv-uefi-unlocker",
             "description": "暂无描述",
-            "stars_today": "1,260 stars today",
-            "url": "https://github.com/0x0funky/agent-sprite-forge"
+            "stars_today": "1,564 stars today",
+            "url": "https://github.com/physicsdolphin/nv-uefi-unlocker"
         },
         {
             "repo": "/mattpocock/skills",
             "description": "暂无描述",
-            "stars_today": "1,489 stars today",
+            "stars_today": "1,051 stars today",
             "url": "https://github.com/mattpocock/skills"
         },
         {
-            "repo": "/KeygraphHQ/shannon",
+            "repo": "/firecrawl/firecrawl",
             "description": "暂无描述",
-            "stars_today": "207 stars today",
-            "url": "https://github.com/KeygraphHQ/shannon"
+            "stars_today": "909 stars today",
+            "url": "https://github.com/firecrawl/firecrawl"
         },
         {
-            "repo": "/opendatalab/MinerU",
+            "repo": "/t8y2/motty",
             "description": "暂无描述",
-            "stars_today": "968 stars today",
-            "url": "https://github.com/opendatalab/MinerU"
+            "stars_today": "124 stars today",
+            "url": "https://github.com/t8y2/motty"
         },
         {
-            "repo": "/soxoj/maigret",
+            "repo": "/AlexsJones/llmfit",
             "description": "暂无描述",
-            "stars_today": "152 stars today",
-            "url": "https://github.com/soxoj/maigret"
+            "stars_today": "45 stars today",
+            "url": "https://github.com/AlexsJones/llmfit"
         }
     ]
 }
